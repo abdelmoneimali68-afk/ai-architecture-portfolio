@@ -1,0 +1,5 @@
+{
+  "omar":  {"name": "Omar (synthetic)",  "level": "L1", "department": "Finance"},
+  "sara":  {"name": "Sara (synthetic)",  "level": "L2", "department": "Support"},
+  "lina":  {"name": "Lina (synthetic)",  "level": "L2", "department": "HR"}
+}
