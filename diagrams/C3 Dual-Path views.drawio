@@ -1,0 +1,203 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="sg1ENO8tO8Ey1cjiZe9m">
+    <mxGraphModel dx="4329" dy="2875" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wttml7qU7w9dUZv9XsW0-29" parent="1" style="swimlane;swimlaneCorners=1;startSize=60;" value="Internal Operations Assistant" vertex="1">
+          <mxGeometry height="840" width="1310" x="-1330" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-24" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-26" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-28" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Response&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="40" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-27" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Output Safeguard&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="200" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-25" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;LLM Layer&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="375" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-23" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Reranking&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="830" y="692.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-33" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-44" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-30" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Retrieval&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="970" y="692.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-10" parent="wttml7qU7w9dUZv9XsW0-29" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Vector DB (e.g., Qdrant / Milvus)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="880" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-9" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Embedding Service&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="740" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-7" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Chunking &amp;amp; Metadata Tagging (with access level)" vertex="1">
+          <mxGeometry height="150" width="150" x="540" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-8" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-6" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-37" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-5" parent="wttml7qU7w9dUZv9XsW0-29" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Object Storage&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="220" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-2" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;Admin uploads documents&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-1" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-38" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-35" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Parsing / OCR&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="410" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-13" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Employee (Web App)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="20" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-54" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-19" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Backend Service&lt;/span&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="190" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-12" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-65" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-87" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="465" />
+              <mxPoint x="800" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-90" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-15" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Query (RAG) Service&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;(Query Parsing &amp;amp; Intent Gate)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="130" x="570" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-45" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-43" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Vector DB&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="1110" y="692.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-47" parent="wttml7qU7w9dUZv9XsW0-29" style="swimlane;swimlaneCorners=1;" value="Ingestion Service" vertex="1">
+          <mxGeometry height="200" width="330" x="390" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-77" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-48" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=1;whiteSpace=wrap;html=1;" value="Access check (code)" vertex="1">
+          <mxGeometry height="140" width="120" x="350" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-93" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="wttml7qU7w9dUZv9XsW0-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="667.5" y="608" />
+            </Array>
+            <mxPoint x="670" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-17" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Input Safeguard&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="510" y="548" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-81" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" target="wttml7qU7w9dUZv9XsW0-78">
+          <mxGeometry relative="1" x="-0.0479" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="650" />
+              <mxPoint x="640" y="650" />
+              <mxPoint x="640" y="707.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-64" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=1;whiteSpace=wrap;html=1;" value="Tools Service (read-only)" vertex="1">
+          <mxGeometry height="140" width="120" x="900" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-67" parent="wttml7qU7w9dUZv9XsW0-29" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Order/invoice question" vertex="1">
+          <mxGeometry height="30" width="140" x="720" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-21" parent="wttml7qU7w9dUZv9XsW0-29" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(43, 50, 64); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Query Embedding&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="740" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-46" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-58" parent="wttml7qU7w9dUZv9XsW0-29" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Policy question" vertex="1">
+          <mxGeometry height="30" width="120" x="750" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-78" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=1;whiteSpace=wrap;html=1;" value="Prompt Builder." vertex="1">
+          <mxGeometry height="105" width="107" x="673" y="717.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-79" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-78" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-490" y="710" as="sourcePoint" />
+            <mxPoint x="-585" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-22" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-11" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;box-sizing: border-box; border: 0px solid; margin: 0px; padding: 0px; font-weight: 600; color: rgb(22, 29, 41); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Path B — Online Inference Flow&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="350" x="50" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-3" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;box-sizing: border-box; border: 0px solid; margin: 0px; padding: 0px; font-weight: 600; color: rgb(22, 29, 41); font-family: &amp;quot;IBM Plex Sans&amp;quot;, system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif, &amp;quot;IBM Plex Sans Arabic&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Tahoma, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Path A — Offline Ingestion Flow&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="350" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-82" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=1;whiteSpace=wrap;html=1;" value="PII filter" vertex="1">
+          <mxGeometry height="105" width="107" x="540" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-86" parent="wttml7qU7w9dUZv9XsW0-29" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="read-only SQL" vertex="1">
+          <mxGeometry height="30" width="90" x="1030" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-88" parent="wttml7qU7w9dUZv9XsW0-29" style="rounded=1;whiteSpace=wrap;html=1;" value="Chatbot DB" vertex="1">
+          <mxGeometry height="90" width="80" x="450" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-89" edge="1" parent="wttml7qU7w9dUZv9XsW0-29" source="wttml7qU7w9dUZv9XsW0-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.021;entryY=0.391;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Company login" vertex="1">
+          <mxGeometry height="140" width="120" x="-1570" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-52" edge="1" parent="1" source="wttml7qU7w9dUZv9XsW0-49" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=0.633;exitY=0.006;exitDx=0;exitDy=0;exitPerimeter=0;" target="wttml7qU7w9dUZv9XsW0-48" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1050" y="630" />
+            </Array>
+            <mxPoint x="-710" y="820" as="sourcePoint" />
+            <mxPoint x="-510" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Order/Invoice/CRM DB" vertex="1">
+          <mxGeometry height="140" width="120" x="130" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-83" edge="1" parent="1" source="wttml7qU7w9dUZv9XsW0-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-64" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wttml7qU7w9dUZv9XsW0-85" edge="1" parent="1" source="wttml7qU7w9dUZv9XsW0-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="wttml7qU7w9dUZv9XsW0-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
